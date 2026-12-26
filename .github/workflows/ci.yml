@@ -1,6 +1,14 @@
 name: ci 
 on:
   push:
+    paths-ignore:
+      - ".docs/**"
+      - ".claude/**"
+      - ".workflow/**"
+      - ".taskmaster/**"
+      - ".screenshots/**"
+      - ".mockups/**"
+      - "*.md"
     branches:
       - master 
       - main
