@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "slug": "vps-ssh-hardening",
+  "title": "Poradnik VPS: utwardzanie SSH może nic nie zmienić",
+  "status": "pending",
+  "request": "Przegląd 2027-01-01: docs/setup_vps.md:122 sed nie pasuje do domyślnych wpisów, sshd_config.d ma pierwszeństwo, usługa to ssh",
+  "goal": "",
+  "done_when": "",
+  "depends_on": [],
+  "plan": [],
+  "subtasks": [],
+  "decisions": [],
+  "questions": [],
+  "notes": [],
+  "created": "2027-01-01T11:49:57+01:00",
+  "updated": "2027-01-01T11:49:57+01:00"
+}
