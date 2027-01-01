@@ -1,0 +1,17 @@
+{
+  "id": 4,
+  "slug": "ssh-klucz-prywatny-na",
+  "title": "Poradniki SSH: klucz prywatny zostaje na serwerze",
+  "status": "pending",
+  "request": "Przegląd 2027-01-01: docs/setup_vps.md:48,79-116 i docs/setup_ssh.md:19,54-61; generować lokalnie i usuwać kopie",
+  "goal": "",
+  "done_when": "",
+  "depends_on": [],
+  "plan": [],
+  "subtasks": [],
+  "decisions": [],
+  "questions": [],
+  "notes": [],
+  "created": "2027-01-01T11:50:04+01:00",
+  "updated": "2027-01-01T11:50:04+01:00"
+}
