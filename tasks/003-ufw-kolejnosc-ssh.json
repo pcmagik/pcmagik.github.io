@@ -1,0 +1,17 @@
+{
+  "id": 3,
+  "slug": "ufw-kolejnosc-ssh",
+  "title": "Poradnik Linux: ufw enable przed regułą SSH",
+  "status": "pending",
+  "request": "Przegląd 2027-01-01: docs/setup_linux.md:161 przed allow ssh w linii 164, grozi odcięciem od serwera",
+  "goal": "",
+  "done_when": "",
+  "depends_on": [],
+  "plan": [],
+  "subtasks": [],
+  "decisions": [],
+  "questions": [],
+  "notes": [],
+  "created": "2027-01-01T11:50:00+01:00",
+  "updated": "2027-01-01T11:50:00+01:00"
+}
